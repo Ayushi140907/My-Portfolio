@@ -4,9 +4,9 @@ import { motion } from "motion/react";
 
 const HeroText = () => {
   const words = [
-    "Android Apps",
-    "Spring Boot APIs",
-    "Full Stack Solutions",
+    "React Applications",
+    "Modern Websites",
+    "Frontend Solutions",
   ];
 
   const variants = {
@@ -17,7 +17,7 @@ const HeroText = () => {
   return (
     <div className="z-10 mt-20 text-center md:mt-40 md:text-left rounded-3xl bg-clip-text">
 
-      {/* Desktop */}
+      {/* ================= Desktop ================= */}
 
       <div className="hidden md:flex flex-col c-space">
 
@@ -28,7 +28,10 @@ const HeroText = () => {
           animate="visible"
           transition={{ delay: 1 }}
         >
-          Hi, I'm <span className="text-cyan-400">Harsh Raj</span>
+          Hi, I'm{" "}
+          <span className="text-pink-400 font-bold">
+            Ayushi Kumari
+          </span>
         </motion.h1>
 
         <div className="flex flex-col items-start">
@@ -40,11 +43,11 @@ const HeroText = () => {
             animate="visible"
             transition={{ delay: 1.2 }}
           >
-            Software Engineer
+            Software Developer
             <br />
-            Android Developer &
+            Full Stack Developer &
             <br />
-            Spring Boot Enthusiast
+            React Enthusiast
           </motion.p>
 
           <motion.div
@@ -60,13 +63,15 @@ const HeroText = () => {
           </motion.div>
 
           <motion.p
-            className="text-3xl mid:text-4xl font-medium text-neutral-300 mt-3"
+            className="text-3xl mid:text-4xl font-medium text-neutral-300 mt-3 max-w-4xl"
             variants={variants}
             initial="hidden"
             animate="visible"
             transition={{ delay: 1.8 }}
           >
-            Building Real-World Software That Solves Real Problems
+            Turning Ideas into Beautiful, Responsive &
+            <br />
+            User-Friendly Web Experiences.
           </motion.p>
 
           {/* Buttons */}
@@ -80,23 +85,23 @@ const HeroText = () => {
             <a
               href="/resume.pdf"
               download
-              className="px-6 py-3 rounded-xl bg-cyan-500 hover:bg-cyan-400 transition-all duration-300 text-white font-semibold"
+              className="px-6 py-3 rounded-xl bg-pink-500 hover:bg-pink-400 transition-all duration-300 text-white font-semibold shadow-lg shadow-pink-500/30"
             >
               📄 Download Resume
             </a>
 
             <a
               href="#contact"
-              className="px-6 py-3 rounded-xl border border-cyan-500 text-cyan-400 hover:bg-cyan-500 hover:text-white transition-all duration-300 font-semibold"
+              className="px-6 py-3 rounded-xl border border-pink-500 text-pink-400 hover:bg-pink-500 hover:text-white transition-all duration-300 font-semibold"
             >
-              📩 Contact Me
+              💌 Contact Me
             </a>
           </motion.div>
 
         </div>
       </div>
 
-      {/* Mobile */}
+      {/* ================= Mobile ================= */}
 
       <div className="flex flex-col space-y-4 md:hidden">
 
@@ -107,7 +112,10 @@ const HeroText = () => {
           animate="visible"
           transition={{ delay: 1 }}
         >
-          Hi, I'm <span className="text-cyan-400">Harsh Raj</span>
+          Hi, I'm{" "}
+          <span className="text-pink-400 font-bold">
+            Ayushi Kumari
+          </span>
         </motion.p>
 
         <motion.p
@@ -117,7 +125,7 @@ const HeroText = () => {
           animate="visible"
           transition={{ delay: 1.2 }}
         >
-          Software Engineer
+          Software Developer
         </motion.p>
 
         <motion.p
@@ -127,9 +135,9 @@ const HeroText = () => {
           animate="visible"
           transition={{ delay: 1.4 }}
         >
-          Android Developer &
+          Full Stack Developer
           <br />
-          Spring Boot Enthusiast
+          React Enthusiast
         </motion.p>
 
         <motion.div
@@ -151,7 +159,9 @@ const HeroText = () => {
           animate="visible"
           transition={{ delay: 1.8 }}
         >
-          Building Real-World Software That Solves Real Problems
+          Turning Ideas into Beautiful,
+          <br />
+          Responsive Web Experiences.
         </motion.p>
 
         {/* Mobile Buttons */}
@@ -165,16 +175,16 @@ const HeroText = () => {
           <a
             href="/resume.pdf"
             download
-            className="text-center px-6 py-3 rounded-xl bg-cyan-500 text-white font-semibold"
+            className="text-center px-6 py-3 rounded-xl bg-pink-500 hover:bg-pink-400 text-white font-semibold"
           >
             📄 Download Resume
           </a>
 
           <a
             href="#contact"
-            className="text-center px-6 py-3 rounded-xl border border-cyan-500 text-cyan-400 font-semibold"
+            className="text-center px-6 py-3 rounded-xl border border-pink-500 text-pink-400 hover:bg-pink-500 hover:text-white font-semibold transition-all"
           >
-            📩 Contact Me
+            💌 Contact Me
           </a>
         </motion.div>
 

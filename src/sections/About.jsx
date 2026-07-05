@@ -25,24 +25,21 @@ const About = () => {
 
           <div className="z-10">
             <p className="text-lg sm:text-xl mt-2 mb-2">
-              Hi, I'm <span className="text-cyan-400">Harsh Raj</span> —
-              Software Engineer | Android Developer | Spring Boot Enthusiast.
+              Hi, I'm <span className="text-cyan-400">Ayushi Kumari</span> —
+              Software Engineer | Full Stack Developer | React.Js Enthusiast.
             </p>
 
             <p className="subtext">
-              I'm a B.Tech Computer Science student at Jaipur National
-              University with a strong passion for Android development and
-              Full-Stack Software Engineering.
-              <br />
-              <br />
-              I specialize in building scalable Android applications using
-              Kotlin, Jetpack Compose, Spring Boot, React, PostgreSQL and
-              MySQL.
-              <br />
-              <br />
-              I enjoy solving real-world problems through technology and love
-              building modern, user-friendly applications with clean
-              architecture and production-ready code.
+              I'm Ayushi Kumari, a B.Tech Computer Science Engineering student at
+              Vivekanand Global University with a strong passion for Frontend and
+              Full Stack Web Development.
+
+              I specialize in building responsive web applications using React.js,
+              JavaScript, TypeScript, Tailwind CSS and modern frontend technologies.
+
+              I enjoy creating clean, user-friendly interfaces, solving real-world
+              problems and continuously improving my development skills through
+              practical projects.
             </p>
           </div>
 
@@ -59,54 +56,54 @@ const About = () => {
           >
 
             <p className="flex items-end text-5xl text-gray-500">
-              CODE • BUILD • LEARN
+              DESIGN • DEVELOP • DEPLOY
             </p>
 
             <Card
               style={{ rotate: "75deg", top: "30%", left: "20%" }}
-              text="Android"
+              text="React Js"
               containerRef={grid2Container}
             />
 
             <Card
               style={{ rotate: "-30deg", top: "60%", left: "45%" }}
-              text="Spring Boot"
+              text="Typescript"
               containerRef={grid2Container}
             />
 
             <Card
               style={{ rotate: "90deg", bottom: "30%", left: "70%" }}
-              text="Kotlin"
+              text="Tailwind CSS"
               containerRef={grid2Container}
             />
 
             <Card
               style={{ rotate: "-45deg", top: "55%", left: "0%" }}
-              text="REST APIs"
+              text="JavaScript"
               containerRef={grid2Container}
             />
 
             <Card
               style={{ rotate: "20deg", top: "10%", left: "38%" }}
-              text="React"
+              text="HTML5"
               containerRef={grid2Container}
             />
 
             <Card
               style={{ rotate: "15deg", bottom: "10%", left: "5%" }}
-              text="PostgreSQL"
+              text="CSS3"
               containerRef={grid2Container}
             />
 
             <Card
               style={{ rotate: "-60deg", top: "15%", right: "5%" }}
-              text="MySQL"
+              text=" Github"
               containerRef={grid2Container}
             />
 
             <Card
               style={{ rotate: "10deg", bottom: "50%", left: "75%" }}
-              text="Firebase"
+              text="Git"
               containerRef={grid2Container}
             />
 
@@ -169,7 +166,7 @@ const About = () => {
             <p className="subtext text-gray-300 drop-shadow-md">
               Bihar, India 🇮🇳
               <br />
-              Open to Internship, Full-Time and Remote Opportunities.
+              Open to Internship, Freelance and Remote Opportunities.
             </p>
 
           </div>
@@ -182,7 +179,7 @@ const About = () => {
           <div className="flex flex-col items-center justify-center gap-4 size-full">
 
             <p className="text-center headtext">
-              Let's Build Something Amazing Together 🚀
+              Let's Create Amazing Digital Experiences 💖
             </p>
 
             <CopyEmailButton />
@@ -200,10 +197,9 @@ const About = () => {
             <p className="headtext">Tech Stack</p>
 
             <p className="subtext">
-              Java • Kotlin • Spring Boot • Android • React • MySQL •
-              PostgreSQL • Firebase • Git • GitHub • REST APIs • Jetpack
-              Compose
-            </p>
+             C • C++ • Java • HTML • CSS • Tailwind CSS • JavaScript •
+             React.js • TypeScript • Git • GitHub
+           </p>
 
           </div>
 

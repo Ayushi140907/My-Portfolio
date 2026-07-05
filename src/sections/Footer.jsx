@@ -27,7 +27,7 @@ const Footer = () => {
                 target="_blank"
                 rel="noopener noreferrer"
                 aria-label={`Visit ${social.name}`}
-                className="transition-opacity hover:opacity-80 rounded focus-visible:outline focus-visible:outline-2 focus-visible:outline-cyan-500"
+                className="transition-opacity hover:opacity-80 rounded focus-visible:outline focus-visible:outline-2 focus-visible:outline-pink-500"
               >
                 <img
                   src={social.icon}
@@ -42,8 +42,8 @@ const Footer = () => {
       </nav>
 
       <p>
-        © {year} <span className="text-cyan-400 font-semibold">Harsh Raj</span>. All Rights Reserved.
-      </p>
+  © {year} <span className="text-cyan-400 font-semibold">Harsh Raj</span>. All Rights Reserved.
+</p>
     </footer>
   );
 };

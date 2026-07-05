@@ -92,7 +92,7 @@ const Navbar = () => {
            <a
   href="/"
   className="flex items-center gap-2 transition-opacity hover:opacity-80"
-  aria-label="Harsh Raj - Home"
+  aria-label="Ayushi Kumari - Home"
 >
   <img
     src="/logo.png"
@@ -100,7 +100,7 @@ const Navbar = () => {
     className="w-8 h-8 rounded-full object-cover shadow-sm"
   />
   <span className="text-xl font-bold text-cyan-400 hidden sm:block">
-    Harsh Raj
+    Ayushi Kumari
   </span>
 </a>
 

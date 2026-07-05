@@ -1,171 +1,226 @@
-/**
- * Contact.jsx – Phase 2 exhaustive-deps + Phase 4 a11y
- *
- * Phase 2 fixes:
- * - handleChange uses functional setState to avoid stale formData closure
- * - showAlertMessage wrapped in useCallback (stable reference)
- * - clearTimeout called in cleanup to prevent setState-after-unmount
- *
- * Phase 4 a11y:
- * - <section> has aria-labelledby pointing to the h2
- * - form has aria-label
- * - submit button has aria-describedby for loading state
- * - All labels are properly connected via htmlFor/id
- */
+import { useState, useCallback, useRef } from "react";
+import Alert from "../components/Alert";
+import { Particles } from "../components/Particles";
 
-import { useState, useCallback, useRef } from 'react';
-import Alert from '../components/Alert';
-import { Particles } from '../components/Particles';
-
-const INITIAL_FORM = { name: '', email: '', message: '' };
+const INITIAL_FORM = {
+  name: "",
+  email: "",
+  message: "",
+};
 
 const Contact = () => {
-  const [formData,     setFormData]     = useState(INITIAL_FORM);
-  const [isLoading,    setIsLoading]    = useState(false);
-  const [showAlert,    setShowAlert]    = useState(false);
-  const [alertType,    setAlertType]    = useState('success');
-  const [alertMessage, setAlertMessage] = useState('');
-  const alertTimerRef = useRef(null);
+  const [formData, setFormData] = useState(INITIAL_FORM);
+  const [isLoading, setIsLoading] = useState(false);
+  const [showAlert, setShowAlert] = useState(false);
+  const [alertType, setAlertType] = useState("success");
+  const [alertMessage, setAlertMessage] = useState("");
 
-  // Phase 2: functional update avoids stale closure on formData
+  const timerRef = useRef(null);
+
   const handleChange = useCallback((e) => {
     const { name, value } = e.target;
-    setFormData((prev) => ({ ...prev, [name]: value }));
+
+    setFormData((prev) => ({
+      ...prev,
+      [name]: value,
+    }));
   }, []);
 
-  // Phase 2: stable reference, cleanup prevents setState after unmount
   const showAlertMessage = useCallback((type, message) => {
     setAlertType(type);
     setAlertMessage(message);
     setShowAlert(true);
-    clearTimeout(alertTimerRef.current);
-    alertTimerRef.current = setTimeout(() => setShowAlert(false), 5000);
+
+    clearTimeout(timerRef.current);
+
+    timerRef.current = setTimeout(() => {
+      setShowAlert(false);
+    }, 5000);
   }, []);
 
   const handleSubmit = useCallback(
     (e) => {
       e.preventDefault();
+
       setIsLoading(true);
 
       try {
         const subject = `Portfolio Contact from ${formData.name}`;
-        const body = `Name: ${formData.name}\nEmail: ${formData.email}\n\nMessage:\n${formData.message}`;
-        
-        // Use the native mailto link to open the user's default email client
-        window.location.href = `mailto:hraj85605@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+
+        const body = `
+Name : ${formData.name}
+
+Email : ${formData.email}
+
+Message :
+
+${formData.message}
+`;
+
+        window.location.href = `mailto:pihu.work4@gmail.com?subject=${encodeURIComponent(
+          subject
+        )}&body=${encodeURIComponent(body)}`;
 
         setFormData(INITIAL_FORM);
-        showAlertMessage('success', 'Opening your email client...');
-      } catch (err) {
-        console.error('[Contact] Mailto error:', err);
-        showAlertMessage('danger', 'Something went wrong. Please try again.');
+
+        showAlertMessage(
+          "success",
+          "Opening your email application..."
+        );
+      } catch (error) {
+        console.log(error);
+
+        showAlertMessage(
+          "danger",
+          "Something went wrong. Please try again."
+        );
       } finally {
         setIsLoading(false);
       }
     },
-    [formData, showAlertMessage],
+    [formData, showAlertMessage]
   );
 
   return (
     <section
       id="contact"
-      aria-labelledby="contact-heading"
       className="w-full max-w-[1400px] mx-auto px-4 md:px-8 xl:px-16 relative flex items-center c-space section-spacing"
     >
       <Particles
         className="absolute inset-0 -z-50"
-        quantity={100}
+        quantity={120}
         ease={80}
-        color="#ffffff"
+        color="#ec4899"
         refresh
-        aria-hidden="true"
       />
 
-      {showAlert && <Alert type={alertType} text={alertMessage} />}
+      {showAlert && (
+        <Alert
+          type={alertType}
+          text={alertMessage}
+        />
+      )}
 
-      <div className="flex flex-col items-center justify-center max-w-md p-5 mx-auto border border-white/10 rounded-2xl bg-primary">
-        <div className="flex flex-col items-start w-full gap-5 mb-10">
-          <h2 id="contact-heading" className="text-heading">Let's Talk</h2>
-          <p className="font-normal text-neutral-400">
-            Looking for an Android Developer, Spring Boot Developer, or Software Engineer?
-Feel free to reach out for internships, freelance work, collaborations, or full-time opportunities.
+      <div className="flex flex-col items-center justify-center max-w-md p-6 mx-auto rounded-2xl border border-pink-500/20 bg-primary">
+
+        <div className="flex flex-col gap-5 mb-10">
+
+          <h2 className="text-heading">
+            Let's Connect 💖
+          </h2>
+
+          <p className="text-neutral-400 leading-7">
+
+            I'm always excited to connect with amazing people,
+            collaborate on innovative projects and explore new
+            opportunities.
+
+            <br />
+            <br />
+
+            Whether it's an internship, freelance project,
+            collaboration or full-time opportunity —
+            feel free to reach out anytime.
+
           </p>
+
         </div>
 
         <form
           className="w-full"
           onSubmit={handleSubmit}
-          aria-label="Contact form"
-          noValidate
         >
+
           {/* Name */}
+
           <div className="mb-5">
-            <label htmlFor="contact-name" className="field-label">
+
+            <label className="field-label">
               Full Name
             </label>
+
             <input
-              id="contact-name"
               name="name"
               type="text"
+              placeholder="Enter your name"
               className="field-input field-input-focus"
-              placeholder="Your Name"
-              autoComplete="name"
               value={formData.name}
               onChange={handleChange}
               required
-              aria-required="true"
             />
+
           </div>
 
           {/* Email */}
+
           <div className="mb-5">
-            <label htmlFor="contact-email" className="field-label">
-              Email address
+
+            <label className="field-label">
+              Email Address
             </label>
+
             <input
-              id="contact-email"
               name="email"
               type="email"
+              placeholder="example@gmail.com"
               className="field-input field-input-focus"
-              placeholder="Yourname@email.com"
-              autoComplete="email"
               value={formData.email}
               onChange={handleChange}
               required
-              aria-required="true"
             />
+
           </div>
 
           {/* Message */}
+
           <div className="mb-5">
-            <label htmlFor="contact-message" className="field-label">
+
+            <label className="field-label">
               Message
             </label>
+
             <textarea
-              id="contact-message"
+              rows={5}
               name="message"
-              rows="4"
+              placeholder="Write your message..."
               className="field-input field-input-focus"
-              placeholder="Share your thoughts…"
               value={formData.message}
               onChange={handleChange}
               required
-              aria-required="true"
             />
+
           </div>
 
           <button
             type="submit"
-            id="contact-submit"
-            aria-busy={isLoading}
-            aria-label={isLoading ? 'Sending your message…' : 'Send message'}
-            className="w-full px-1 py-3 text-lg text-center rounded-md cursor-pointer bg-radial from-lavender to-royal hover-animation focus-visible:outline focus-visible:outline-2 focus-visible:outline-indigo-500"
             disabled={isLoading}
+            className="w-full py-3 rounded-xl bg-gradient-to-r from-pink-500 via-fuchsia-500 to-purple-500 hover:scale-[1.02] transition-all duration-300 text-white font-semibold"
           >
-            {isLoading ? 'Sending…' : 'Send'}
+            {isLoading ? "Sending..." : "Send Message 💌"}
           </button>
+
         </form>
+
+        {/* Contact Details */}
+
+        <div className="mt-8 text-center space-y-2">
+
+          <p className="text-pink-400 font-semibold">
+            📧 pihu.work4@gmail.com
+          </p>
+
+          <p className="text-neutral-400">
+            📞 +91 9508695347
+          </p>
+
+          <p className="text-neutral-400">
+            📍 Muzaffarpur, Bihar
+          </p>
+
+        </div>
+
       </div>
+
     </section>
   );
 };

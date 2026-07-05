@@ -1,117 +1,83 @@
-// NOTE: Use optimized image assets (compressed, modern formats) for all project images for best performance.
-
 export const myProjects = [
   {
     id: 1,
-    title: "PowerSeva",
+    title: "My Portfolio",
     description:
-      "A Smart Power Cut Tracking & Complaint Management System for reporting and managing electricity complaints.",
-    subDescription: [
-      "Developed Android application using Kotlin & Jetpack Compose.",
-      "Built Spring Boot REST APIs with JWT Authentication.",
-      "Integrated MySQL database with complaint tracking and technician management.",
-    ],
-    href: "https://github.com/Harsh121415",
-    logo: "",
-    image: "",
-    tags: [
-      { id: 1, name: "Kotlin", path: "/assets/logos/react.svg" },
-      { id: 2, name: "Spring Boot", path: "/assets/logos/javascript.svg" },
-      { id: 3, name: "MySQL", path: "/assets/logos/sqlite.svg" },
-    ],
+      "A modern developer portfolio built using React, Tailwind CSS and Framer Motion to showcase my projects, skills and achievements.",
+    href: "https://github.com/Ayushi140907/My-Portfolio",
   },
 
   {
     id: 2,
-    title: "College Management System",
+    title: "Weather Hub",
     description:
-      "A Full Stack College Management Platform for Students, Faculty and Administration.",
-    subDescription: [
-      "Developed using Kotlin, Spring Boot and PostgreSQL.",
-      "Role-based Authentication with JWT.",
-      "Attendance, Complaint, Notice and Student Management.",
-    ],
-    href: "https://github.com/Harsh121415",
-    logo: "",
-    image: "",
-    tags: [
-      { id: 1, name: "Kotlin", path: "/assets/logos/react.svg" },
-      { id: 2, name: "Spring Boot", path: "/assets/logos/javascript.svg" },
-      { id: 3, name: "PostgreSQL", path: "/assets/logos/sqlite.svg" },
-    ],
+      "A React Weather application that provides real-time weather information using Weather API with a clean and responsive interface.",
+    href: "https://github.com/Ayushi140907/Weather-Hub-project",
   },
 
   {
     id: 3,
-    title: "React Portfolio",
+    title: "Expense Tracker",
     description:
-      "Personal Portfolio built using React, Three.js and Framer Motion.",
-    subDescription: [
-      "Responsive design.",
-      "Modern UI animations.",
-      "Professional developer portfolio.",
-    ],
-    href: "https://github.com/Harsh121415",
-    logo: "",
-    image: "",
-    tags: [
-      { id: 1, name: "React", path: "/assets/logos/react.svg" },
-      { id: 2, name: "Three.js", path: "/assets/logos/threejs.svg" },
-      { id: 3, name: "CSS", path: "/assets/logos/css3.svg" },
-    ],
+      "A React-based Expense Tracker application to manage income and expenses with an intuitive user interface.",
+    href: "",
+  },
+
+  {
+    id: 4,
+    title: "React Todo App",
+    description:
+      "A responsive Todo application with Local Storage support for persistent task management.",
+    href: "",
   },
 ];
-
 export const mySocials = [
-  {
-    name: "WhatsApp",
-    href: "https://wa.me/917857839885",
-    icon: "/assets/socials/whatsApp.svg",
-  },
   {
     name: "LinkedIn",
     href: "https://www.linkedin.com/in/harsh-raj-86a577286/",
     icon: "/assets/socials/linkedIn.svg",
   },
+
+  {
+    name: "GitHub",
+    href: "https://github.com/Harsh121415",
+    icon: "/assets/socials/github.jpg"
+  },
+
   {
     name: "Instagram",
     href: "https://www.instagram.com/the.__harsh_/",
     icon: "/assets/socials/instagram.svg",
   },
-];
 
+  {
+    name: "WhatsApp",
+    href: "https://wa.me/917857839885",
+    icon: "/assets/socials/whatsapp.svg"
+  },
+];
 export const experiences = [
   {
-    title: "Android Application Development",
-    job: "Personal Projects",
-    date: "2024 - Present",
+    title: "React JS Intern",
+    job: "Codetech IT Solutions",
+    date: "2026",
     contents: [
-      "Building Android applications using Kotlin and Jetpack Compose.",
-      "Following MVVM Architecture and Clean Code principles.",
-      "Integrating REST APIs with Retrofit.",
+      "Developed responsive web applications using React.js.",
+      "Built reusable UI components and improved frontend performance.",
+      "Developed projects including Portfolio Website, Weather Hub, Expense Tracker and React Todo Application.",
+      "Collaborated with the team to deliver modern and user-friendly interfaces.",
     ],
   },
 
   {
-    title: "Backend Development",
-    job: "Spring Boot",
-    date: "2024 - Present",
+    title: "Bachelor of Technology",
+    job: "Vivekananda Global University",
+    date: "2025 - 2029",
     contents: [
-      "Developing REST APIs using Spring Boot.",
-      "JWT Authentication and Role Based Authorization.",
-      "Working with MySQL and PostgreSQL databases.",
-    ],
-  },
-
-  {
-    title: "B.Tech Computer Science Engineering",
-    job: "Jaipur National University",
-    date: "2023 - 2027",
-    contents: [
-      "Focused on Android Development.",
-      "Building Full Stack Applications.",
-      "Learning DSA, System Design and Backend Engineering.",
-      "Developed PowerSeva and College Management System.",
+      "B.Tech in Computer Science & Engineering.",
+      "Focused on Full Stack Web Development.",
+      "Skilled in React.js, JavaScript, TypeScript, HTML, CSS and Tailwind CSS.",
+      "Passionate about building responsive and scalable web applications.",
     ],
   },
 ];

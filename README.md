@@ -1,20 +1,19 @@
-# 🚀 Harsh Raj — Portfolio
+# 🚀 Ayushi Kumari — Portfolio
 
-A modern, interactive developer portfolio built with **React**, **Three.js**, **Framer Motion**, and **Tailwind CSS**. This portfolio showcases my Android, Full Stack, and Web Development projects with smooth animations and an immersive 3D experience.
+A modern, interactive developer portfolio built with **React**, **Framer Motion**, and **Tailwind CSS**. This portfolio showcases my projects, technical skills, internships, and web development journey with smooth animations and a premium user experience.
 
 ---
 
 ## ✨ Features
 
-- 🚀 Interactive 3D Hero Section
-- 🎨 Modern UI with Framer Motion Animations
+- 🚀 Modern Hero Section
+- 🎨 Smooth Framer Motion Animations
 - 📱 Fully Responsive Design
 - ⚡ Smooth Scrolling with Lenis
-- 🌍 Interactive Globe
 - 💼 Project Showcase
-- 👨‍💻 Experience Timeline
+- 👩‍💻 Experience Timeline
 - 📧 Contact Form Integration
-- 🌙 Modern Dark Theme
+- 🌙 Beautiful Dark Theme
 - ♿ Accessibility Optimized
 - 🔍 SEO Friendly
 - 📱 Mobile Friendly
@@ -25,13 +24,13 @@ A modern, interactive developer portfolio built with **React**, **Three.js**, **
 
 | Category | Technologies |
 |----------|--------------|
-| Frontend | React 19, Tailwind CSS, Framer Motion |
-| 3D | Three.js, React Three Fiber, Drei |
-| Backend | Spring Boot, Java |
-| Database | MySQL, PostgreSQL |
-| Android | Kotlin, Jetpack Compose |
+| Frontend | React.js, JavaScript, TypeScript |
+| Styling | Tailwind CSS, CSS3 |
+| Animation | Framer Motion |
+| Languages | C, C++, Java |
+| Version Control | Git, GitHub |
 | Build Tool | Vite |
-| Deployment | Vercel / Netlify |
+| Deployment | Vercel |
 
 ---
 
@@ -46,7 +45,7 @@ A modern, interactive developer portfolio built with **React**, **Three.js**, **
 
 ```bash
 # Clone Repository
-git clone https://github.com/Harsh121415/My-Portfolio.git
+git clone https://github.com/Ayushi140907/My-Portfolio.git
 
 # Open Folder
 cd My-Portfolio
@@ -58,9 +57,9 @@ npm install
 npm run dev
 ```
 
-The project will run at
+The project will run at:
 
-```
+```text
 http://localhost:5173
 ```
 
@@ -77,7 +76,7 @@ npm run preview
 
 # 📁 Folder Structure
 
-```
+```text
 src
 │
 ├── components
@@ -93,48 +92,79 @@ src
 
 # 💻 Projects
 
-### 🚀 PowerSeva
+### 🌐 My Portfolio
 
-Android based Smart Electricity Complaint Management System built using
+A responsive developer portfolio built using:
 
-- Kotlin
-- Jetpack Compose
-- Spring Boot
-- MySQL
-- JWT Authentication
-
----
-
-### 🎓 College Management System
-
-Complete College ERP Solution
-
-- Kotlin
-- Spring Boot
-- PostgreSQL
-- REST APIs
-
----
-
-### 🌐 React Portfolio
-
-Personal Portfolio built using
-
-- React
-- Three.js
-- Framer Motion
+- React.js
 - Tailwind CSS
+- Framer Motion
+- JavaScript
+
+---
+
+### ☁️ Weather Hub
+
+A modern weather forecasting application built using:
+
+- React.js
+- Weather API
+- JavaScript
+- CSS
+
+---
+
+### 💰 Expense Tracker
+
+A responsive expense management application featuring:
+
+- React.js
+- JavaScript
+- State Management
+
+---
+
+### ✅ React Todo App
+
+A task management application featuring:
+
+- React.js
+- Local Storage
+- JavaScript
+
+---
+
+# 💼 Experience
+
+### React JS Intern
+
+**Codetech IT Solutions**
+
+- Developed responsive React.js applications.
+- Built reusable UI components.
+- Created Portfolio, Weather Hub, Expense Tracker and Todo App.
+- Improved frontend performance and user experience.
+
+---
+
+# 🎓 Education
+
+### B.Tech Computer Science Engineering
+
+**Vivekananda Global University**
+
+**2025 – 2029**
 
 ---
 
 # ⚡ Performance
 
 - Lazy Loading
-- Code Splitting
-- Optimized Images
 - Responsive Design
 - Smooth Animations
 - SEO Optimized
+- Optimized Assets
+- Fast Build using Vite
 
 ---
 
@@ -146,28 +176,28 @@ This project is open source under the MIT License.
 
 # 📬 Contact
 
-### 👨‍💻 Harsh Raj
+### 👩‍💻 Ayushi Kumari
 
 📧 Email
 
-hraj85605@gmail.com
+pihu.work4@gmail.com
 
 🐱 GitHub
 
-https://github.com/Harsh121415
+https://github.com/Ayushi140907
 
 💼 LinkedIn
 
-https://www.linkedin.com/in/harsh-raj-86a577286/
+https://www.linkedin.com/in/ayushi-choudhary-9787b2408
 
 📷 Instagram
 
-https://www.instagram.com/the.__harsh_/
+https://www.instagram.com/ayushi_________.09
 
 💬 WhatsApp
 
-https://wa.me/917857839885
+https://wa.me/919508695347
 
 ---
 
-Made with ❤️ by **Harsh Raj**
+Made with ❤️ by **Ayushi Kumari**

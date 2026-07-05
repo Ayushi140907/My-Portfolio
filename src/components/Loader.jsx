@@ -26,7 +26,7 @@ export default function CanvasLoader() {
               cy="50"
               r="45"
               fill="none"
-              stroke="#22d3ee"
+              stroke="#ec4899"
               strokeWidth="3"
               strokeLinecap="round"
               initial={{ pathLength: 0 }}
@@ -42,7 +42,7 @@ export default function CanvasLoader() {
         </div>
 
         <p className="mt-5 text-white/40 uppercase tracking-[4px]">
-          Loading...
+          Loading Portfolio...
         </p>
       </div>
     </Html>
@@ -74,23 +74,31 @@ export function PageLoader() {
           exit={{ opacity: 0 }}
           transition={{ duration: 0.8 }}
         >
-          <div className="text-center">
+          {/* Pink Glow */}
+          <div className="absolute w-[600px] h-[600px] rounded-full bg-pink-500/10 blur-[120px]" />
 
+          <div className="relative text-center">
+
+            {/* Name */}
             <motion.h1
               initial={{ y: 20, opacity: 0 }}
               animate={{ y: 0, opacity: 1 }}
               transition={{ duration: 1 }}
               className="text-5xl md:text-7xl font-bold text-white"
             >
-              HARSH{" "}
-              <span className="text-cyan-400">
-                RAJ
+              AYUSHI{" "}
+              <span className="text-pink-400">
+                KUMARI
               </span>
             </motion.h1>
 
+            {/* Subtitle */}
+
             <p className="mt-3 tracking-[8px] uppercase text-white/40 text-sm">
-              Software Engineer
+              Software Developer • Full Stack Developer
             </p>
+
+            {/* Progress */}
 
             <div className="mt-16 w-72">
 
@@ -99,7 +107,8 @@ export function PageLoader() {
                 <motion.div
                   initial={{ width: 0 }}
                   animate={{ width: `${progress}%` }}
-                  className="h-full bg-gradient-to-r from-cyan-500 to-blue-500"
+                  transition={{ duration: 0.4 }}
+                  className="h-full bg-gradient-to-r from-pink-500 via-fuchsia-500 to-purple-500"
                 />
 
               </div>
@@ -110,16 +119,21 @@ export function PageLoader() {
                   Initializing Portfolio
                 </span>
 
-                <span className="text-cyan-400 text-xs font-mono">
-                  {Math.floor(progress)}%
+                <span className="text-pink-400 text-xs font-mono">
+                  {Math.floor(progress)
+                    .toString()
+                    .padStart(3, "0")}
+                  %
                 </span>
 
               </div>
 
             </div>
 
+            {/* Bottom */}
+
             <div className="mt-14 text-white/20 text-xs tracking-[5px] uppercase">
-              Android • Spring Boot • React
+              React • TypeScript • JavaScript • Tailwind CSS
             </div>
 
           </div>
