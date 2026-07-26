@@ -83,7 +83,7 @@ const HeroText = () => {
             transition={{ delay: 2 }}
           >
             <a
-              href="/resume.pdf"
+              href="/AyushiResume_1.pdf"
               download
               className="px-6 py-3 rounded-xl bg-pink-500 hover:bg-pink-400 transition-all duration-300 text-white font-semibold shadow-lg shadow-pink-500/30"
             >
@@ -173,7 +173,7 @@ const HeroText = () => {
           transition={{ delay: 2 }}
         >
           <a
-            href="/resume.pdf"
+            href="/AyushiResume_1.pdf"
             download
             className="text-center px-6 py-3 rounded-xl bg-pink-500 hover:bg-pink-400 text-white font-semibold"
           >
