@@ -42,7 +42,7 @@ const Footer = () => {
       </nav>
 
       <p>
-  © {year} <span className="text-cyan-400 font-semibold">Harsh Raj</span>. All Rights Reserved.
+  © {year} <span className="text-cyan-400 font-semibold">Ayushi Kumari</span>. All Rights Reserved.
 </p>
     </footer>
   );

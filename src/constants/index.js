@@ -20,7 +20,7 @@ export const myProjects = [
     title: "Expense Tracker",
     description:
       "A React-based Expense Tracker application to manage income and expenses with an intuitive user interface.",
-    href: "",
+    href: "https://github.com/Ayushi140907/Expense-Tracker",
   },
 
   {
@@ -28,7 +28,7 @@ export const myProjects = [
     title: "React Todo App",
     description:
       "A responsive Todo application with Local Storage support for persistent task management.",
-    href: "",
+    href: "https://github.com/Ayushi140907/React-To-Do-with-local-storage",
   },
 ];
 export const mySocials = [
