@@ -210,10 +210,6 @@ ${formData.message}
           </p>
 
           <p className="text-neutral-400">
-            📞 +91 9508695347
-          </p>
-
-          <p className="text-neutral-400">
             📍 Muzaffarpur, Bihar
           </p>
 

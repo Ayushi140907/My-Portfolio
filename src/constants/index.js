@@ -34,27 +34,18 @@ export const myProjects = [
 export const mySocials = [
   {
     name: "LinkedIn",
-    href: "https://www.linkedin.com/in/harsh-raj-86a577286/",
+    href: "https://www.linkedin.com/in/ayushi-choudhary-9787b2408/",
     icon: "/assets/socials/linkedIn.svg",
   },
 
   {
     name: "GitHub",
-    href: "https://github.com/Harsh121415",
+    href: "https://github.com/Ayushi140907",
     icon: "/assets/socials/github.jpg"
   },
 
-  {
-    name: "Instagram",
-    href: "https://www.instagram.com/the.__harsh_/",
-    icon: "/assets/socials/instagram.svg",
-  },
 
-  {
-    name: "WhatsApp",
-    href: "https://wa.me/917857839885",
-    icon: "/assets/socials/whatsapp.svg"
-  },
+  
 ];
 export const experiences = [
   {
